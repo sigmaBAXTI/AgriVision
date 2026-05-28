@@ -1,0 +1,25 @@
+2026-05-17 13:06:18 | INFO | apple_main | ============================================================
+2026-05-17 13:06:18 | INFO | apple_main | Apple Leaf Disease API starting
+2026-05-17 13:06:18 | INFO | apple_main | ============================================================
+2026-05-17 13:06:18 | INFO | apple_ai.services.apple_yolo_service | Loading Apple YOLO model from /home/sigma/.var/app/org.telegram.desktop/data/TelegramDesktop/tdata/temp_data/BMI/models/apple_leaf_disease_model.pt
+2026-05-17 13:06:18 | INFO | apple_ai.services.apple_yolo_service | Apple YOLO model loaded successfully on cpu
+2026-05-17 13:06:18 | INFO | apple_main | Apple YOLO model loaded at startup
+2026-05-17 13:06:18 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/apple/health "HTTP/1.1 200 OK"
+2026-05-17 13:06:18 | INFO | apple_main | Apple Leaf Disease API shutdown complete
+2026-05-17 13:06:26 | INFO | apple_main | ============================================================
+2026-05-17 13:06:26 | INFO | apple_main | Apple Leaf Disease API starting
+2026-05-17 13:06:26 | INFO | apple_main | ============================================================
+2026-05-17 13:06:26 | INFO | apple_ai.services.apple_yolo_service | Loading Apple YOLO model from /home/sigma/.var/app/org.telegram.desktop/data/TelegramDesktop/tdata/temp_data/BMI/models/apple_leaf_disease_model.pt
+2026-05-17 13:06:26 | INFO | apple_ai.services.apple_yolo_service | Apple YOLO model loaded successfully on cpu
+2026-05-17 13:06:26 | INFO | apple_main | Apple YOLO model loaded at startup
+2026-05-17 13:06:27 | INFO | httpx | HTTP Request: POST http://testserver/api/v1/apple/predict "HTTP/1.1 200 OK"
+2026-05-17 13:06:27 | INFO | apple_main | Apple Leaf Disease API shutdown complete
+2026-05-17 13:06:36 | INFO | apple_main | ============================================================
+2026-05-17 13:06:36 | INFO | apple_main | Apple Leaf Disease API starting
+2026-05-17 13:06:36 | INFO | apple_main | ============================================================
+2026-05-17 13:06:36 | INFO | apple_ai.services.apple_yolo_service | Loading Apple YOLO model from /home/sigma/.var/app/org.telegram.desktop/data/TelegramDesktop/tdata/temp_data/BMI/models/apple_leaf_disease_model.pt
+2026-05-17 13:06:36 | INFO | apple_ai.services.apple_yolo_service | Apple YOLO model loaded successfully on cpu
+2026-05-17 13:06:36 | INFO | apple_main | Apple YOLO model loaded at startup
+2026-05-17 13:06:36 | INFO | httpx | HTTP Request: POST http://testserver/api/v1/apple/predict "HTTP/1.1 200 OK"
+2026-05-17 13:06:36 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/apple/results/result_sample_leaf_b849c54d9b42.jpg "HTTP/1.1 200 OK"
+2026-05-17 13:06:36 | INFO | apple_main | Apple Leaf Disease API shutdown complete

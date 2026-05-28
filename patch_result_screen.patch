@@ -1,0 +1,113 @@
+--- mobile/src/screens/ResultScreen.js
++++ mobile/src/screens/ResultScreen.js
+@@ -174,7 +174,7 @@
+                 </View>
+ 
+                 {/* Recommended Products */}
+-                {result?.products && result.products.length > 0 && (
++                {!isHealthy && result?.products && result.products.length > 0 && (
+                     <View style={styles.productsSection}>
+                         <Text style={styles.sectionTitle}>Tavsiya etilgan mahsulotlar:</Text>
+                         <ScrollView
+@@ -201,10 +201,13 @@
+                                         />
+                                     )}
+                                     <View style={styles.productInfo}>
+                                         <Text style={styles.productCategory}>{item.category}</Text>
+                                         <Text style={styles.productName} numberOfLines={1}>{item.name}</Text>
+-                                        <Text style={styles.productPrice}>{item.price}</Text>
++                                        <View style={styles.priceContainer}>
++                                            <Text style={styles.productPrice}>{item.price}</Text>
++                                            <View style={styles.buyButton}><Text style={styles.buyButtonText}>Xarid qilish</Text></View>
++                                        </View>
+                                     </View>
+                                 </TouchableOpacity>
+                             ))}
+@@ -343,26 +346,27 @@
+     },
+     productsList: {
+         paddingRight: 20,
++        paddingVertical: 10,
+     },
+     productCard: {
+-        width: 160,
++        width: 170,
+         backgroundColor: theme.colors.surface,
+-        borderRadius: 15,
++        borderRadius: 16,
+         marginRight: 15,
+         overflow: 'hidden',
+         borderWidth: 1,
+-        borderColor: theme.colors.border,
+-        elevation: 2,
++        borderColor: 'rgba(0,0,0,0.05)',
++        elevation: 4,
++        shadowColor: '#000',
++        shadowOffset: { width: 0, height: 4 },
++        shadowOpacity: 0.1,
++        shadowRadius: 6,
+     },
+     productImage: {
+         width: '100%',
+-        height: 100,
++        height: 120,
+         resizeMode: 'cover',
+     },
+     imagePlaceholder: {
+         backgroundColor: '#E8F5E9',
+         justifyContent: 'center',
+         alignItems: 'center',
+-        resizeMode: undefined,
++        height: 120,
+     },
+     placeholderEmoji: {
+         fontSize: 28,
+@@ -375,12 +379,12 @@
+         textAlign: 'center',
+     },
+     productInfo: {
+-        padding: 10,
++        padding: 12,
+     },
+     productCategory: {
+         fontSize: 10,
+         color: theme.colors.primary,
+         fontWeight: 'bold',
+         textTransform: 'uppercase',
+-        marginBottom: 4,
++        marginBottom: 4,
++        letterSpacing: 0.5,
+     },
+     productName: {
+-        fontSize: 12,
++        fontSize: 13,
+         fontWeight: 'bold',
+         color: theme.colors.text,
+-        marginBottom: 4,
++        marginBottom: 8,
+     },
+-    productPrice: {
+-        fontSize: 12,
++    priceContainer: {
++        flexDirection: 'row',
++        justifyContent: 'space-between',
++        alignItems: 'center',
++    },
++    productPrice: {
++        fontSize: 13,
+         fontWeight: 'bold',
+         color: theme.colors.accent,
+     },
++    buyButton: {
++        backgroundColor: theme.colors.primary + '20',
++        paddingHorizontal: 8,
++        paddingVertical: 4,
++        borderRadius: 8,
++    },
++    buyButtonText: {
++        fontSize: 10,
++        fontWeight: 'bold',
++        color: theme.colors.primary,
++    },
+     doneButton: {
+         backgroundColor: theme.colors.primary,

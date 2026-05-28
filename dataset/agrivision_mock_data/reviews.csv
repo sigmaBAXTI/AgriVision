@@ -1,0 +1,1101 @@
+review_id,product_id,user_id,stars,title,comment,created_at,verified_purchase
+R1484274386,P100146,U5049,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-09,True
+R12230f264d,P100118,U5157,3,Yaxshi,Sotuvchi tez javob berdi.,2025-09-10,True
+Rcfc2e44017,P100000,U5040,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-12,True
+R4a3de4b21a,P100202,U5103,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-11,True
+R1affaee4f1,P100035,U5023,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-22,False
+R9697bd5856,P100178,U5088,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-03,False
+R09a70d460b,P100232,U5103,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-06,True
+R75fe0c06bb,P100259,U5027,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-07,True
+R2f70a4ef29,P100059,U5205,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-16,False
+R1368c88ef5,P100128,U5177,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-23,True
+Ra1f2c74eab,P100124,U5193,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-27,False
+Rbc946d2415,P100014,U5123,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-18,True
+R40a09ad51a,P100112,U5173,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-20,True
+R22c3971bcb,P100180,U5132,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-07,True
+R1f47480a17,P100047,U5102,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-27,True
+R0fd9aee804,P100091,U5121,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-26,False
+Rda66973d40,P100137,U5046,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-19,True
+Rfed848ad8b,P100102,U5060,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-07,True
+R661001d0b1,P100103,U5213,3,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-12-01,True
+Rc9eece54b7,P100054,U5030,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-05,True
+Rd8715463bd,P100021,U5217,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-06,True
+R260efe18bf,P100140,U5125,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-11-11,True
+R8e238f35ba,P100065,U5013,3,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-01,False
+R6fe1c7420b,P100016,U5128,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-15,True
+Re09f85df57,P100061,U5178,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-20,False
+Rf028c525bc,P100006,U5172,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-27,True
+Rf5d68f89be,P100185,U5156,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-19,True
+R3466b8bc1e,P100137,U5120,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-03,True
+R1963f97ec1,P100217,U5053,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-12-05,True
+R1f2bcbba95,P100205,U5071,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-25,True
+R85fb645d9f,P100117,U5208,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-11-09,False
+R21a7c47979,P100221,U5219,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-08,False
+R7451d003ff,P100076,U5121,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-17,True
+R84bcda4597,P100161,U5201,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-04,True
+R8f084a5b8c,P100024,U5101,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-10-12,True
+R8aed5b419b,P100130,U5121,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-25,False
+R2052d556fc,P100133,U5092,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-21,False
+Rf747f12b58,P100131,U5088,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-02,True
+Rf940907d49,P100101,U5147,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-01-16,True
+R82cc29f3f2,P100145,U5090,5,O'rtacha,Sotuvchi tez javob berdi.,2026-01-09,True
+R73b2da6343,P100228,U5020,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-13,True
+Rd3fadbfd5b,P100074,U5042,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-17,True
+R83c21414a9,P100207,U5217,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-12,True
+Rde0b3df626,P100160,U5081,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-08,True
+Raefb6a9d04,P100202,U5069,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-29,True
+Raa426266a3,P100230,U5105,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-06,True
+Rce59feb211,P100120,U5169,5,O'rtacha,Sotuvchi tez javob berdi.,2025-09-21,True
+R3c0e691800,P100203,U5026,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-31,True
+R6bd6e06a6d,P100013,U5197,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-22,True
+Rf402345633,P100079,U5021,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-19,True
+R62559ae924,P100145,U5113,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-04,True
+R5a721b8d3f,P100087,U5007,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-12-01,False
+Rfe1746470d,P100166,U5121,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-09,True
+Rf131a442c5,P100069,U5178,3,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-30,True
+R2ab8ac6d9e,P100222,U5134,5,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-15,True
+R8f4e5dbd6c,P100177,U5123,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-23,True
+Rf8e158a965,P100187,U5105,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-17,True
+Ra57abd8ea5,P100069,U5088,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-15,True
+Ree9b5a2c52,P100251,U5193,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-03,False
+Rbdfcabb380,P100149,U5152,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-19,True
+Rbef36b25ed,P100210,U5143,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-03,True
+Rf1b4511c9f,P100199,U5212,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-07,True
+R4e54a1e78d,P100122,U5132,3,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-09,True
+Refc9e296a8,P100137,U5105,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-17,True
+Rb606fbec44,P100056,U5163,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-12-25,True
+R6b4e610563,P100251,U5048,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-09,True
+R1eb3c5610e,P100011,U5047,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-08,True
+Ra6972a997b,P100224,U5186,5,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-24,True
+R02cc7095b7,P100252,U5055,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-19,False
+R06243511fb,P100255,U5095,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-09,True
+R1d1ebafe62,P100074,U5014,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-19,True
+Rfdc8a7fbe0,P100092,U5049,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-04,True
+Ree2c18ece2,P100127,U5098,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-09,True
+R4b9f0e04e8,P100048,U5133,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-31,True
+Rd874c25df8,P100159,U5082,5,Yaxshi,Sotuvchi tez javob berdi.,2025-09-11,False
+Rfe68a97b3c,P100062,U5064,3,Kutilgandek,Sotuvchi tez javob berdi.,2025-11-16,True
+Rf2dfc1c16d,P100026,U5170,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-31,True
+Rc7eb9b44fb,P100166,U5003,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-28,True
+Re2ac47f646,P100124,U5002,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-12-31,False
+Reca07562ef,P100079,U5095,5,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-11,True
+R2e9fe55bf4,P100173,U5194,3,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-16,True
+R2ffce53568,P100078,U5179,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-03,True
+R5c8dffce2c,P100162,U5142,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-22,False
+R6fc888c198,P100010,U5176,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-05,True
+R3e7d4d2536,P100020,U5124,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-22,True
+R4f6a1817a5,P100250,U5048,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-18,True
+Rdd240d55b0,P100239,U5070,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-12,True
+Rbb02313b51,P100079,U5115,5,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-17,True
+R715299800a,P100000,U5198,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-07,False
+R679f069548,P100009,U5158,3,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-01,True
+R6e3649b621,P100032,U5168,3,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-19,True
+R06b85c48b2,P100254,U5196,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-04,True
+Red617d2d59,P100209,U5164,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-25,True
+R220dd36c0d,P100034,U5011,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-09,True
+Ra1c2359609,P100248,U5049,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-25,True
+R60ac379787,P100198,U5168,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2026-02-07,False
+R6d3843cbec,P100131,U5012,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-03,False
+R1a625cc6e7,P100006,U5053,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-21,True
+R06608b0455,P100031,U5092,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-16,False
+Rdc0c0b87cf,P100029,U5210,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-14,True
+Rc4255f1ee1,P100036,U5213,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-26,False
+R6a68bb3a19,P100049,U5025,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-15,True
+R777919ce7b,P100098,U5134,3,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-24,True
+R3a2a824e13,P100091,U5142,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-16,False
+R1fff161ff7,P100183,U5172,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-12-19,False
+Rbb250ffc96,P100085,U5202,3,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-12-12,True
+R4bdd8cccdd,P100080,U5136,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-30,False
+Re794d325e0,P100166,U5216,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-20,False
+Rf0a3b8bd15,P100165,U5155,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-01-18,True
+Rc75be67e15,P100130,U5092,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-11,True
+R5b9370303e,P100017,U5072,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-11,True
+Rd6494adc13,P100154,U5001,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-25,False
+R5ae95e5f23,P100011,U5197,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-20,True
+R3fdd12ed01,P100079,U5024,5,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-01,True
+R1a4aa2f314,P100135,U5093,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-30,True
+R81b7e096c0,P100153,U5023,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-24,False
+Rd713286bb1,P100039,U5185,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-15,True
+Ra63059134c,P100048,U5152,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-10,False
+Rf04383d97f,P100195,U5020,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-29,False
+R3d43fdeb89,P100222,U5106,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-02,False
+R527565e0d7,P100195,U5013,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-09-11,True
+Rbf7904f643,P100076,U5083,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-27,True
+R25ec3c782f,P100201,U5114,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2026-01-08,True
+Ra2b71f4156,P100221,U5074,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-04,True
+R64520b5c91,P100243,U5146,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-19,True
+R650f2b9fbf,P100043,U5102,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-04,False
+Rc903a57278,P100246,U5143,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-11,False
+Rf07d2ce459,P100100,U5143,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-01-13,True
+Rb99a8415d5,P100036,U5068,3,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-26,True
+Re4f78ce049,P100211,U5108,5,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-19,True
+Ra5238086e3,P100012,U5197,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-29,True
+R294be3782b,P100226,U5159,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-12,False
+R786a836e7d,P100119,U5051,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-10,False
+R23e3b0f687,P100043,U5028,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-02,False
+R45e6cbf722,P100075,U5213,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-27,False
+R18bc1490ba,P100056,U5078,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-06,True
+Rfcdafbce50,P100108,U5052,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-11-06,True
+Rf517278745,P100072,U5177,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-05,True
+R436cb5f836,P100022,U5065,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-12,True
+R8689ada1c7,P100138,U5013,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-03,True
+R56572d7883,P100138,U5169,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-28,True
+Rd5494100af,P100197,U5059,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-26,False
+Ref47ea96b5,P100248,U5152,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-18,True
+R9d8345e4c9,P100234,U5143,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-11,True
+Re24cb18c6e,P100156,U5085,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-11,True
+Rfd73010347,P100180,U5090,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-31,False
+R1d8c0ab363,P100256,U5070,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-11-05,False
+Rc08d2d0d2d,P100015,U5142,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-09,True
+R69f1039ef2,P100201,U5168,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-07,True
+Rd07fad3d1f,P100116,U5106,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-10,True
+R51b7357643,P100159,U5154,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-17,True
+R536c85a873,P100070,U5148,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-22,False
+R0735a07f97,P100158,U5176,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-05,True
+R4c6c756078,P100074,U5167,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-21,True
+Rddbb4d7b91,P100060,U5047,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-08,False
+Rc18c67a4bc,P100211,U5105,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-10,True
+R00ee456688,P100096,U5027,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-07,False
+R799f4591a9,P100136,U5155,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-30,True
+Rba65639201,P100118,U5175,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-21,False
+R18bebe195c,P100244,U5034,2,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-30,False
+R2036f240f7,P100191,U5047,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-31,True
+R17a5097264,P100098,U5057,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-04,False
+R57c02a4bbd,P100211,U5056,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-22,False
+R0f7b4e4617,P100033,U5045,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2026-01-04,False
+Rfd412f5d2d,P100234,U5063,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-11,True
+Rd7aa132b99,P100194,U5184,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-04,False
+Ra5860424c2,P100019,U5133,5,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-26,False
+R4da7505175,P100021,U5062,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-11,False
+Rcafe6d6bc3,P100020,U5142,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-13,True
+R9b86660b0a,P100225,U5101,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-28,True
+R5d2e374dc5,P100150,U5156,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-11,False
+Rdd82a7b583,P100237,U5212,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-24,False
+R667dca921c,P100057,U5046,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-01-18,True
+R0c5ae182c2,P100211,U5082,3,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-16,True
+R62510230c4,P100103,U5116,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-22,False
+R79e1d08089,P100083,U5183,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-24,True
+R9bdf327f7b,P100230,U5162,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-13,False
+R6412b2a154,P100081,U5096,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-12,False
+Rd90ba428d5,P100171,U5144,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-12,False
+R42d8ee2498,P100091,U5196,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-17,True
+Re916be0af2,P100228,U5073,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-01,False
+R36c864e2b3,P100103,U5000,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-04,True
+R3a12221604,P100255,U5139,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-05,True
+R4096153bbe,P100243,U5116,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-21,True
+R89808d7343,P100003,U5062,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-06,True
+Rc19ec4871a,P100106,U5012,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-15,False
+R5a9e711471,P100018,U5037,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-26,False
+Rabb2ca6842,P100152,U5084,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-28,True
+Ra85dd2cdbb,P100091,U5041,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-04,False
+Rd0b8006aea,P100090,U5116,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-02,False
+Racc09f1efb,P100047,U5196,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-04,False
+R79ae45ed87,P100034,U5194,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-17,True
+Rbf0c7f94be,P100068,U5031,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-24,True
+R0b7f4baed0,P100107,U5178,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-15,True
+R4694efd2a8,P100044,U5123,5,Kamchilik bor,Sotuvchi tez javob berdi.,2026-02-02,False
+R6901366dca,P100147,U5109,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-06,True
+R70738865d4,P100181,U5033,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2026-01-06,True
+Re0307b83be,P100254,U5126,3,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-30,False
+R4e5a0113f0,P100099,U5000,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-29,True
+Rdcacbbd43e,P100060,U5188,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-12-16,True
+R7249654586,P100170,U5089,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-25,True
+R751722e40a,P100103,U5176,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-18,True
+R04ab6089de,P100259,U5140,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-30,False
+R3f656a5ff4,P100174,U5101,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-05,False
+R24990040df,P100089,U5049,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-01,False
+R928f64736a,P100018,U5165,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-10,True
+R86750a6e65,P100171,U5118,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-15,False
+Ra5f547a7ac,P100153,U5144,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-20,True
+Rd1b5682273,P100009,U5053,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-24,False
+Rf915243420,P100181,U5016,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-08,True
+R636e3e7b35,P100192,U5160,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-25,True
+R745e8e92ca,P100095,U5152,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-20,False
+Rb2c7bf8a39,P100139,U5105,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-31,True
+R176c658015,P100154,U5055,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-15,True
+R955ccaf0aa,P100019,U5199,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-23,True
+Rad82853474,P100247,U5128,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-27,False
+Rb22bdb9177,P100158,U5198,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-26,False
+Rc8b43f0920,P100067,U5052,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-27,True
+R3538b81127,P100059,U5001,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-31,False
+Rc5eec73ece,P100170,U5119,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-12,False
+Rca65c712c8,P100159,U5005,3,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-24,True
+Re9515f4fd4,P100098,U5073,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-21,False
+Rb11653a14d,P100060,U5069,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-10,True
+Rfd3ea9fdf2,P100052,U5052,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-19,True
+R0ddff0e473,P100072,U5180,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-02,True
+R8c18c2ec89,P100159,U5156,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-12-23,True
+R160ab542eb,P100014,U5120,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-28,True
+Rc8f62264fb,P100044,U5109,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-31,False
+R2e62681d52,P100228,U5157,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-25,False
+R4fe10453cb,P100040,U5193,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-10-04,True
+R0262c75374,P100239,U5024,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-29,True
+Re765f70c0d,P100114,U5036,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-03,True
+Rd1d37659bc,P100169,U5201,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-03,True
+R839b46ebb8,P100243,U5028,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-28,False
+R6a93644dc3,P100144,U5196,3,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-26,True
+Re332f7254a,P100052,U5103,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-23,True
+Rceeeaa84f8,P100036,U5202,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-12-28,True
+R52fd804924,P100211,U5061,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-19,True
+Rc18431ec5b,P100246,U5098,3,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-24,False
+R0aeb2a9b97,P100220,U5200,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-27,True
+Re9b558e487,P100120,U5044,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-20,False
+Rb949ff0fa2,P100249,U5029,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-28,True
+R7522042619,P100049,U5210,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-18,False
+Raa1aefc85f,P100035,U5153,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-31,False
+R967a6b610e,P100194,U5083,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-16,True
+R8043a7f2e5,P100071,U5148,3,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-08,False
+R607cfaefb2,P100231,U5136,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-05,True
+Radf4873756,P100100,U5052,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-16,True
+R3309ba2c65,P100155,U5111,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-23,True
+Rafc4f2c675,P100206,U5216,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-16,True
+Rb84b6faccb,P100027,U5000,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-01,True
+Rdfa166cdb8,P100144,U5007,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-30,True
+Rae4f937e85,P100162,U5182,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-07,True
+R888bc99771,P100108,U5169,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-06,True
+R963d2b0e1e,P100196,U5215,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-10,True
+Rd639bc92cb,P100064,U5034,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-05,True
+Rffb447c576,P100249,U5168,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-22,True
+R92a818f089,P100212,U5116,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-18,True
+R70002f712e,P100232,U5130,3,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-12-25,True
+R8a3bfbf35e,P100115,U5047,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-02,True
+R0398293afe,P100121,U5182,3,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-15,False
+R527753c1aa,P100187,U5008,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-02,False
+R100d374a09,P100057,U5148,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-21,True
+R780f8d58c2,P100143,U5119,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-12,False
+R04a6c0f75a,P100045,U5062,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-20,False
+R20598b572d,P100159,U5156,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-15,False
+R02a56db552,P100240,U5116,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-25,False
+R7b9ba60ca6,P100215,U5090,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-13,True
+R6c82e630c3,P100155,U5186,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-16,True
+Rf16d8032a5,P100086,U5146,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-11-14,False
+R7a6e742842,P100013,U5073,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-03,True
+Rda9f90a7dc,P100142,U5064,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-11-11,True
+R6cd8da9491,P100131,U5003,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-02,True
+R94b17c8f08,P100077,U5168,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-15,True
+Rbe55eb830e,P100120,U5124,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-09,True
+Rcb55fa9707,P100043,U5037,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-05,False
+R273da71b1d,P100211,U5197,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-22,False
+Rb0f77099a4,P100085,U5053,3,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-28,True
+R770078af59,P100135,U5193,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-13,True
+Rcd1854de2b,P100243,U5077,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-15,True
+Rae5f6a18f4,P100199,U5121,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-14,False
+Rbc0e15fce8,P100006,U5073,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-20,False
+Rea96d1456f,P100021,U5024,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-30,False
+R56b150ab6c,P100221,U5156,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-25,True
+R2c4f6e79e3,P100050,U5065,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-10,True
+R62c0ab45ef,P100123,U5187,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-20,True
+R88148cff6d,P100092,U5080,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-03,False
+R9a44ff2cca,P100006,U5105,3,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-09-27,False
+Rfbe3b7998e,P100179,U5056,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-04,True
+Rf9ff6e6ce3,P100012,U5158,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-31,False
+R1a36fff046,P100111,U5153,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-01,True
+Re60f6d683a,P100066,U5096,4,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-23,False
+R11bb83e8a1,P100094,U5028,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-04,True
+Rb6af2e9a4a,P100038,U5163,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-19,False
+Re8cf5faa04,P100165,U5065,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-10,False
+R434fdc4fa1,P100195,U5099,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-06,False
+Rc0a15d7133,P100135,U5045,3,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-04,False
+Re640dbb429,P100102,U5156,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-04,True
+R5281e400b8,P100220,U5055,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-09-28,False
+Rcbc0302c2e,P100132,U5026,2,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-19,True
+Rabe32fd22f,P100128,U5198,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-06,True
+Rf82e8fcc40,P100000,U5009,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-08,True
+Rb5b0cdb0ef,P100168,U5100,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-10,False
+Rb819acd026,P100251,U5122,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-18,True
+R451b8a4878,P100001,U5098,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-02,True
+R842202463e,P100183,U5085,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-12,True
+R7ee3222137,P100046,U5093,3,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-21,False
+Rc98fdf712d,P100148,U5165,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-20,True
+R366876908f,P100196,U5169,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-09,False
+Raffac8edbe,P100183,U5124,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-12-22,False
+R8f3e4d6839,P100071,U5009,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-30,True
+Rdf6a2e50d4,P100199,U5016,3,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-18,True
+R3e72f14ba2,P100230,U5004,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-15,True
+R8dacd19617,P100021,U5103,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-12,True
+R5d961db71d,P100076,U5189,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-19,True
+R63dba4bdd5,P100072,U5125,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-30,False
+R3dcb55b0f3,P100023,U5062,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-04,True
+R84c398a8f1,P100025,U5078,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-04,True
+R3c7c6984a1,P100032,U5209,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-06,True
+Raeb7d3c4a6,P100112,U5016,3,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-26,False
+Ra281c8f24a,P100205,U5083,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-26,True
+Rd1b17e706f,P100164,U5214,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-30,True
+R2c39b1f358,P100032,U5030,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-16,True
+R705c4d5e60,P100189,U5141,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-02,False
+R2fbe5ad023,P100020,U5034,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-02-04,True
+R3b1d47b64b,P100080,U5004,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-02,True
+R5b1cf7e839,P100045,U5180,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-11-12,True
+R7dcdf15a2f,P100243,U5177,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-07,True
+R81babe8f94,P100230,U5105,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-04,False
+R4f55560ea7,P100092,U5183,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-23,True
+R7a9202aebb,P100154,U5089,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-21,True
+Rf53cfa01be,P100060,U5135,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-12-02,False
+R141eee2e19,P100259,U5056,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-24,True
+R2ec70f062a,P100099,U5028,4,Yaxshi,Sotuvchi tez javob berdi.,2025-12-31,True
+Rd4099414e7,P100081,U5171,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-03,True
+Ra5ff14b29f,P100222,U5064,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-12-26,True
+R9edca3e40a,P100026,U5137,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-08,True
+R2cfdc59611,P100059,U5018,4,Yaxshi,Sotuvchi tez javob berdi.,2025-12-23,True
+Rf2091e8b75,P100166,U5107,4,Yaxshi,Sotuvchi tez javob berdi.,2025-11-23,True
+R7d73dd3dbf,P100056,U5083,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-31,False
+Ra10898d5cd,P100102,U5096,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-30,True
+R67acef33cf,P100027,U5111,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-04,True
+R7e583d2b69,P100198,U5095,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-20,True
+Rdb5deebbee,P100138,U5051,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-09,False
+R5fab410811,P100030,U5071,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-29,True
+R2319611c07,P100087,U5194,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-15,True
+R8c3eb81b2f,P100087,U5147,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-23,True
+Rc88dd47eb5,P100250,U5055,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-28,True
+Rdb24aa70a8,P100219,U5188,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-23,True
+R886d4f425b,P100113,U5151,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-02,True
+R9914fa4ccb,P100022,U5010,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-08,True
+Re1ac44848a,P100201,U5122,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-25,True
+R37b6a2de2e,P100042,U5142,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-12-14,False
+R9d83f5fad3,P100067,U5091,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-24,True
+R3959440b1c,P100156,U5041,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-25,False
+R8d2687d669,P100012,U5116,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-13,True
+R9a083cf625,P100189,U5160,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-01,False
+Rea9f592a3d,P100036,U5098,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-14,True
+Rf97d660045,P100218,U5192,4,O'rtacha,Sotuvchi tez javob berdi.,2026-02-04,True
+Rc7e156ad8c,P100106,U5201,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-06,False
+R18139270e6,P100028,U5131,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-14,True
+Rf6c58277e9,P100187,U5119,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-03,True
+R75d7f0a17a,P100034,U5143,2,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-06,False
+Rb5e4477238,P100122,U5138,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-01,False
+R066fc63dd0,P100107,U5192,3,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-22,True
+R6caec30964,P100136,U5128,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-10,True
+Rc226deaf7b,P100190,U5088,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-07,True
+R4e28c7720d,P100062,U5120,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-01-15,False
+Rcfe190544b,P100231,U5158,5,O'rtacha,Sotuvchi tez javob berdi.,2025-09-17,True
+Raebd369eea,P100234,U5022,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-16,True
+R74e0da55d7,P100039,U5027,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-29,False
+R35a96d83ff,P100254,U5038,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-02-08,True
+Rc1fc8bb41e,P100213,U5174,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-31,True
+R4102b239be,P100227,U5188,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-14,True
+Rd1f042a393,P100011,U5205,3,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-11-25,True
+R004fc692d5,P100175,U5167,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-03,True
+R79c325c7c8,P100227,U5117,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-10-04,False
+R9475a23e33,P100156,U5043,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-02,True
+Rd9b19a7587,P100147,U5197,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-30,True
+Rd17088b9bd,P100085,U5158,5,Yaxshi,Sotuvchi tez javob berdi.,2026-01-16,True
+R421018cf56,P100089,U5214,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-10,True
+R47d0f3f4f0,P100059,U5010,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-10-03,True
+Rc7c276439f,P100189,U5047,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-09,False
+Rbc5d2e83d8,P100176,U5037,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-17,False
+R8c5f7f9a5a,P100154,U5031,5,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-06,False
+R92695c9412,P100234,U5081,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-18,False
+Rf0d58cc032,P100169,U5165,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-31,False
+R182c113108,P100075,U5204,3,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-23,True
+R3629be2798,P100057,U5187,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-06,False
+R2c0942aceb,P100059,U5078,5,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-06,False
+Re4278f91c9,P100228,U5091,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-15,True
+R26a0790679,P100099,U5149,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-11,True
+Rc28da046a8,P100042,U5137,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-23,False
+R715b0a547e,P100201,U5049,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-02,True
+R67843ef7ae,P100028,U5170,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-08,False
+R095d12af69,P100218,U5094,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-04,True
+R6af843ba86,P100179,U5078,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-09-23,True
+R870d083bb1,P100227,U5189,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-13,True
+R231d4e5f7e,P100217,U5186,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-29,True
+R1c2734c2fe,P100073,U5053,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-13,False
+Re51aadbba4,P100033,U5151,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-02,True
+Rcb070cf0c9,P100139,U5106,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-12-28,False
+R051b5c646f,P100070,U5051,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-14,True
+Raced907b8c,P100021,U5210,3,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-17,True
+R95eae727ef,P100237,U5057,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-10,True
+Rcfba40a2ac,P100241,U5031,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-13,True
+R03bd4f0068,P100251,U5176,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-08,True
+Rc3ff3af82c,P100141,U5126,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-12-02,True
+Rf785c8c6a1,P100223,U5066,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-31,False
+R193673f544,P100061,U5095,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-01-26,True
+R7b816d4ec6,P100132,U5041,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-08,True
+R801721cd0e,P100069,U5091,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-09,True
+Re9552fd267,P100182,U5012,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-14,True
+R0d96c65dfa,P100039,U5131,5,Yaxshi,Sotuvchi tez javob berdi.,2025-10-17,False
+R065532b1dd,P100085,U5139,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-17,True
+Rac8315cbde,P100185,U5024,3,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-11-30,False
+R68a2a76848,P100006,U5035,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-05,False
+R964902f1d9,P100210,U5087,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-26,True
+Red4ac29e86,P100113,U5212,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-02-05,False
+Rbff7f5e10e,P100058,U5106,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-30,False
+R3fe3272155,P100008,U5122,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-02,True
+R1919f4c981,P100226,U5152,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-15,False
+R45cc11b77d,P100014,U5190,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-03,False
+R3497c46e60,P100072,U5176,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-03,True
+Rb836d655a4,P100040,U5108,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-20,True
+Rbf89e297b9,P100247,U5193,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-21,True
+R8f65b2c43a,P100030,U5120,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-12,True
+Ra472935f9d,P100005,U5193,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-02,True
+R4b70227e17,P100102,U5047,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-08,True
+R4adfac9f91,P100142,U5148,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-12,False
+Rd61d43555c,P100123,U5129,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-26,False
+Redad738a24,P100007,U5135,3,Yaxshi,Sotuvchi tez javob berdi.,2025-10-20,False
+R2a9dac0a15,P100087,U5193,2,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-26,False
+R98b234f353,P100258,U5217,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-03,False
+R630cae35ff,P100094,U5112,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-17,False
+Rc615b0a4e7,P100194,U5108,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-29,True
+R3813b18358,P100160,U5031,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-12,True
+Rfd89753a79,P100184,U5180,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-09-11,True
+R40a3d2cc0b,P100252,U5029,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-26,True
+Re4e2532438,P100159,U5175,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-20,True
+R7eae745481,P100219,U5048,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-04,True
+Rbfc9dfd9be,P100251,U5172,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-22,True
+R8da680a888,P100043,U5030,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-12,False
+Rc6f6e2ca73,P100052,U5189,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-03,False
+Rf78fccf446,P100173,U5051,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-02,True
+R89a52a3fa9,P100217,U5185,2,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-27,True
+Rc426ab9280,P100204,U5091,4,Kutilgandek,Sotuvchi tez javob berdi.,2026-02-02,False
+Rab652120ac,P100248,U5130,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-26,True
+R82796c9f1c,P100128,U5125,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-08,False
+R73781323b0,P100015,U5025,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-18,True
+Rc288d78984,P100013,U5045,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-23,True
+R6897d13ca1,P100049,U5194,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-12,False
+Raf1f51490d,P100238,U5051,4,O'rtacha,Sotuvchi tez javob berdi.,2026-01-06,True
+Racbaf62367,P100133,U5138,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-18,True
+Rc53c266be6,P100016,U5110,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-25,True
+R12ad18784a,P100192,U5113,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-09,True
+R401ba2733b,P100155,U5180,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-20,True
+Rb9819ada67,P100199,U5124,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-04,False
+Rac1a4a3594,P100240,U5121,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-08,True
+R4d2a88780f,P100134,U5126,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-05,False
+Re6a20d72f0,P100145,U5082,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-30,True
+Rd9980ba9b6,P100187,U5089,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-09-07,False
+Rc1e6e7de3b,P100174,U5097,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-28,False
+R0889fe1fa2,P100210,U5089,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-11-02,True
+R6c97849cd7,P100159,U5151,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-17,False
+Rdea950a272,P100058,U5086,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-16,True
+Rd369f9b3a7,P100235,U5168,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2026-01-10,False
+Rd143d53b54,P100136,U5005,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-29,True
+Rf9b725e40c,P100162,U5096,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-22,True
+Rfa3f892d30,P100250,U5025,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-23,True
+R36842103c7,P100257,U5207,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-13,True
+Rd6bfdbe51e,P100186,U5111,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-20,False
+Rcac94db465,P100109,U5073,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-16,False
+Rcfdd0fa962,P100205,U5205,3,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-24,False
+R1d2baadb30,P100048,U5151,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-18,True
+Rbbeea5623e,P100243,U5109,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-20,False
+Rb3ba9e7658,P100154,U5129,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-17,True
+Ra8d9505c90,P100212,U5102,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-10,True
+R35621833ef,P100092,U5004,4,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-11,False
+Rc1564aba8c,P100255,U5054,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-29,True
+Rb0da7daed2,P100222,U5144,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-16,True
+R6c24b89df1,P100186,U5118,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-09,False
+R88d59d776d,P100153,U5216,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-21,False
+Rf445303418,P100032,U5162,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-08,False
+Rb208f64e51,P100082,U5065,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-31,True
+R788e3517b9,P100058,U5038,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-02,False
+R0ea2e504cf,P100158,U5118,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-12-21,True
+R5553f2fd1e,P100018,U5051,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-05,True
+Rc46f5681b1,P100142,U5168,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-11,False
+Rfa7c97be53,P100248,U5200,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-22,True
+R1fe890c7c8,P100152,U5016,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-24,True
+Rc0e443e1d4,P100071,U5060,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-07,False
+Rf7d065d282,P100128,U5127,5,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-01,True
+R3f092feac1,P100160,U5084,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-09,False
+Ra6dbeacd2f,P100120,U5108,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-28,True
+R9e59490b43,P100140,U5112,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-29,True
+R971a430bb6,P100191,U5179,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-18,True
+Rb8ec197e34,P100126,U5071,3,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-31,False
+R579be2959b,P100157,U5005,3,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-09-09,False
+R4f7bd8dbbf,P100027,U5176,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-04,True
+Rfff1e2ab8a,P100158,U5163,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-02,True
+R72c2fe615d,P100121,U5219,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-03,False
+Rd1403246e0,P100201,U5065,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-31,True
+Rd1644c348a,P100082,U5112,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-14,False
+Rc3e533d438,P100140,U5020,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-15,False
+Re87405178c,P100170,U5183,3,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-12,False
+R716c3d5535,P100259,U5016,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-02,False
+R6b14bf04fa,P100167,U5116,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-14,True
+R93166cdc2b,P100094,U5161,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-05,True
+R5e0012c65c,P100102,U5160,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-26,True
+R377c72520c,P100080,U5063,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-04,False
+R9af393d413,P100210,U5202,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-01,False
+Rd50f9d2cfa,P100068,U5066,5,Yaxshi,Sotuvchi tez javob berdi.,2026-01-30,False
+Rc9b7bc9565,P100144,U5050,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-04,True
+R63f4892e59,P100193,U5213,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-06,False
+R6a63c7d809,P100117,U5022,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-07,False
+Rdd813c02d5,P100086,U5012,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-12-19,True
+R71d4e164e6,P100076,U5022,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-24,True
+Rc605bff774,P100222,U5197,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-05,True
+Re66574ecab,P100104,U5048,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-05,True
+R20469034e9,P100220,U5219,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-26,False
+Ra118f4d3b3,P100144,U5186,3,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-17,True
+R7588b8fcbc,P100074,U5007,5,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-31,True
+R3d9eadcfff,P100127,U5094,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-27,True
+R69139670ed,P100240,U5034,3,O'rtacha,Sotuvchi tez javob berdi.,2025-12-11,False
+Rac28901675,P100196,U5181,3,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-31,True
+R7b6742e32d,P100048,U5142,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-25,False
+R8a930de231,P100241,U5090,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-02-01,False
+R26840f444e,P100023,U5001,3,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-02-06,True
+R2916c1dd98,P100202,U5171,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-22,True
+R930482f85c,P100091,U5066,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-01-05,False
+Rffe11d0af1,P100239,U5033,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-14,True
+R02a92600a1,P100133,U5029,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-03,True
+Rdae5c6f99c,P100143,U5191,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-12,False
+Rf6b2a615e4,P100134,U5156,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-20,True
+Rf99a243cdf,P100084,U5080,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-09,True
+R10c3905a89,P100225,U5013,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-14,True
+R29f626078e,P100018,U5120,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-29,True
+Rd343bce489,P100253,U5010,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-22,True
+R7e96af7211,P100252,U5028,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-02,True
+R6394361d2c,P100104,U5072,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-09,False
+Rac75335700,P100108,U5149,3,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-25,True
+Rf987bbc6c2,P100039,U5063,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-25,False
+R2eece01bac,P100013,U5072,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-02,True
+R3d4844b435,P100054,U5214,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-08,True
+R3759860bc3,P100245,U5116,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-31,False
+R54d8451571,P100168,U5011,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-25,True
+Rabd6687c5f,P100066,U5054,3,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-11-12,True
+R4b88dfd1fa,P100028,U5190,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-02-02,True
+Rb424ef08b9,P100204,U5065,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-12,True
+R4b8ede7eda,P100106,U5041,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-12,True
+R53fec1c814,P100078,U5030,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-20,False
+Rec4f432956,P100158,U5175,3,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-01,False
+R6de0427263,P100188,U5131,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-24,False
+R56f863feb0,P100243,U5068,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-18,True
+Rc25e2ca3bc,P100216,U5207,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-10-18,True
+Raca6a10fed,P100218,U5023,3,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-11-27,False
+R6d72cf8f5f,P100114,U5165,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-10,False
+R3fcc85d295,P100042,U5074,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-21,False
+R5fee7d2b5a,P100244,U5076,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-16,False
+R6221f1ddbf,P100218,U5075,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-20,True
+R6c862a96e6,P100023,U5131,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-12-18,True
+R91a3f6945d,P100237,U5169,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-11-04,True
+Rb0618d14be,P100041,U5196,4,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-30,False
+R1eb8467638,P100236,U5045,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-12,True
+R6c43098f32,P100152,U5080,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-26,False
+R31c2d832ca,P100230,U5159,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-18,True
+Raab6024015,P100040,U5191,2,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-28,True
+Rf09f25d374,P100009,U5001,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-04,True
+Raed984ceeb,P100244,U5117,3,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-02,False
+R83bb0c2a53,P100155,U5158,3,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-11,False
+Ra1c77e879f,P100044,U5032,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-19,True
+R7fc01a305a,P100008,U5178,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-24,True
+R496ec29ce2,P100074,U5166,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-08,False
+R2fbf95158b,P100097,U5022,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-08,True
+Rad60d5ee48,P100011,U5029,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-23,False
+R28ee01b37a,P100241,U5005,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-02,True
+R94ab134670,P100200,U5013,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-27,True
+Rf2236faf5d,P100221,U5106,4,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-27,True
+Rc75843694a,P100148,U5009,3,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-03,True
+R8371a11f0a,P100249,U5059,3,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-14,True
+R791da0ce96,P100161,U5141,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-16,False
+R8df4934b00,P100059,U5126,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-28,True
+Rf1df0bcabe,P100223,U5005,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-20,True
+R8ee25dbe6e,P100224,U5059,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-29,False
+R1cca44695e,P100173,U5154,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-29,True
+R2920df1780,P100150,U5185,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-16,False
+R2bf1cf1eef,P100184,U5203,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-07,True
+R0c9b1d77a0,P100044,U5170,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-15,True
+Ra04fb32f62,P100251,U5025,3,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-17,True
+Rdc10800a0d,P100024,U5004,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-01,False
+R37f1931862,P100089,U5211,3,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-17,True
+Rd9db96f6a8,P100058,U5158,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-22,True
+R0394fd7e21,P100132,U5087,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-21,True
+Rf813e65ed7,P100077,U5218,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-02,False
+R3bdbd209d9,P100025,U5112,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-28,False
+R5c939b69d7,P100052,U5210,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-08,True
+R1b836c3964,P100060,U5052,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-14,False
+R23a58ba30e,P100259,U5127,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-10,True
+R6ca30971a0,P100171,U5209,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-22,True
+R5040c11535,P100212,U5196,5,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-31,True
+R9da35fa2a4,P100258,U5043,3,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-05,False
+R23f0c3f56b,P100212,U5092,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-02,True
+R371a42d487,P100215,U5201,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-19,True
+R60242b9488,P100209,U5117,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-12-02,False
+R3de31108a0,P100226,U5037,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-11,False
+Rb6f2348e8f,P100043,U5086,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-13,True
+R6a96cf894a,P100201,U5194,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-10-09,False
+R1c61d9740a,P100029,U5161,4,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-12,False
+R4e9dd15e05,P100214,U5102,3,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-20,False
+R0959695c86,P100160,U5088,3,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-14,True
+Rf04a134586,P100075,U5179,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-23,False
+R6365fd2e19,P100226,U5178,3,O'rtacha,Sotuvchi tez javob berdi.,2025-12-13,False
+R8e10048540,P100154,U5021,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-11-25,True
+R68d786771c,P100064,U5133,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-25,True
+R125ebf9ef2,P100159,U5133,4,O'rtacha,Sotuvchi tez javob berdi.,2025-10-11,True
+Rb00f04b97b,P100132,U5061,5,O'rtacha,Sotuvchi tez javob berdi.,2025-12-18,False
+Re52ebcb0a5,P100056,U5187,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-06,True
+R6677816c50,P100181,U5031,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-10-02,True
+Rc25306c87c,P100002,U5116,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-27,True
+Rdae2a8cd02,P100119,U5089,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-25,False
+R12e7111bf5,P100193,U5133,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-27,True
+R7f1933d115,P100098,U5210,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-26,True
+R89b5cd358e,P100217,U5212,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-24,True
+Rf9edf7187e,P100066,U5121,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-20,True
+R78a31e15c4,P100206,U5150,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-11,False
+R5480ec72d9,P100255,U5162,3,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-04,False
+Raae2b310e3,P100213,U5210,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-08,True
+R95c7dd8a66,P100234,U5033,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-01-14,True
+R446c096997,P100108,U5116,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-11,False
+Rdd17d9b0a3,P100189,U5030,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-29,True
+Rf060ed941f,P100148,U5010,3,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-01,True
+R776b716b95,P100191,U5077,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-08,False
+R80680538de,P100072,U5200,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-13,False
+R5844dfff87,P100156,U5072,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-04,True
+R24213515ba,P100178,U5017,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-02,True
+Ref4693f2a3,P100231,U5086,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-03,True
+Rded1c627b7,P100070,U5129,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-25,False
+Re27cd0ceae,P100076,U5186,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-07,False
+R24017d98d2,P100209,U5099,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-26,True
+R9454b67710,P100226,U5188,4,O'rtacha,Sotuvchi tez javob berdi.,2025-09-23,False
+R262dc77ce5,P100012,U5146,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-19,True
+R479ab15fdc,P100063,U5164,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-20,False
+Re0d68bc0a1,P100027,U5145,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-31,True
+Rf549632a55,P100009,U5030,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-17,False
+R401094f026,P100140,U5201,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-27,True
+Rb5e5799520,P100164,U5102,3,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-04,False
+Rd782aca0d1,P100011,U5087,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-16,True
+Rcd358bc2a8,P100162,U5097,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-30,False
+R7132247218,P100086,U5073,3,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-05,False
+Rfa3d040952,P100078,U5078,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-14,True
+Rcfca8735ce,P100166,U5046,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-15,True
+Re128e6e944,P100050,U5081,3,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-22,True
+R06859a43f7,P100061,U5013,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-31,True
+R3bb3111097,P100252,U5130,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-30,True
+R25de70219a,P100162,U5118,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-17,True
+R6ea0af8169,P100208,U5162,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-08,True
+Rc3c52e7fab,P100051,U5063,3,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-03,True
+Ree93b3ebb3,P100208,U5114,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-07,True
+Rea9e38dd5c,P100072,U5095,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-02,True
+R39cfd32b10,P100216,U5142,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-01,False
+R27015e1a01,P100148,U5167,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-16,False
+R4fc2e78446,P100246,U5069,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-07,False
+R358c0894d2,P100108,U5149,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-12,True
+R7519d26bfe,P100035,U5076,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-02,False
+R08cb1edaad,P100143,U5110,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-01-08,False
+R76c6982b6d,P100162,U5174,5,O'rtacha,Sotuvchi tez javob berdi.,2025-11-06,False
+R6d39a212d5,P100231,U5069,5,Yaxshi,Sotuvchi tez javob berdi.,2025-11-22,True
+R464ddeaf5e,P100235,U5153,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-05,True
+R856873cdf3,P100001,U5155,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-03,False
+R721235977b,P100211,U5142,4,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-04,False
+R870c4563a8,P100041,U5201,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-20,True
+R6eef7288a7,P100227,U5172,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-06,False
+R103d8ac3bb,P100183,U5099,5,Yaxshi,Sotuvchi tez javob berdi.,2025-09-03,True
+Rc6ca82f911,P100189,U5049,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-27,False
+R8a468f5d95,P100143,U5174,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-20,True
+Rad440f6816,P100155,U5206,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-30,False
+Ra0575205a2,P100185,U5009,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-03,True
+R53ed29e5f0,P100100,U5210,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-29,False
+Rec83ff22e0,P100256,U5126,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-20,False
+Re313d475b1,P100089,U5016,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-17,True
+R7361c9c341,P100116,U5133,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-20,False
+Re1d48a9384,P100011,U5177,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-05,True
+Rc600a3e18f,P100232,U5000,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-14,False
+Rc1cee1fd8f,P100165,U5110,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-02,False
+R0640be1a27,P100238,U5126,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-09-12,False
+R6ea5dc6a48,P100114,U5012,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-15,True
+R9616b2f764,P100002,U5100,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-21,False
+Rcf82576acc,P100012,U5188,5,Yaxshi,Sotuvchi tez javob berdi.,2025-12-18,False
+Rec3ccdbeda,P100127,U5050,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-19,True
+R57766dcfc6,P100049,U5007,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-07,True
+R0082ad5e23,P100171,U5215,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-28,True
+Rec0d50fd62,P100174,U5213,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-12,False
+R8555e70b27,P100037,U5198,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-12-22,False
+R4b4d93ee6d,P100228,U5148,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-16,False
+R7422185be2,P100193,U5080,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-03,True
+R575bda062d,P100226,U5014,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-02-08,True
+R04a4781586,P100052,U5173,3,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-09-14,True
+Rfad20803a5,P100195,U5102,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-12-15,True
+Rffecdd593b,P100005,U5116,3,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-19,False
+R05c01ed79e,P100051,U5086,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-07,True
+R7c6ad63441,P100168,U5150,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-27,True
+R33479ca22f,P100034,U5151,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-03,True
+R2dda3e1140,P100131,U5090,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-06,True
+Rd35238c0cd,P100124,U5035,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-03,True
+R28c7aba993,P100223,U5131,5,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-19,True
+R38b5127b2f,P100074,U5037,2,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-02,True
+Re384092ba4,P100188,U5002,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-08,True
+Reb729a94ba,P100259,U5209,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-18,True
+Rc422b2ca42,P100102,U5163,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-27,True
+Rdfcb67dc5e,P100243,U5177,3,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-01,False
+R8852f440bb,P100171,U5157,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-24,True
+R19580e0ec9,P100232,U5202,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-27,False
+R99573a0436,P100114,U5177,3,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-07,True
+Rd28ac847f1,P100246,U5188,5,O'rtacha,Sotuvchi tez javob berdi.,2025-12-06,True
+R6857f28ef3,P100094,U5211,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-03,True
+Rb851946e51,P100015,U5142,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-14,True
+Rddf22ae43c,P100184,U5011,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-21,True
+R6db72db77a,P100112,U5067,3,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-26,False
+Rbcc38c6e38,P100125,U5045,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-16,False
+R2181adff5d,P100051,U5005,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-07,False
+R8aea86e682,P100056,U5086,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-26,True
+R24ef6cf499,P100190,U5169,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2026-02-07,False
+Rc6108147ba,P100033,U5030,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-19,True
+Re155a1f4c6,P100193,U5177,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-01,True
+Rbb1344f3e2,P100125,U5011,3,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-19,False
+R013ea76abe,P100150,U5202,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-03,True
+R9c6ad21141,P100143,U5032,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2026-01-04,True
+Re82383b577,P100041,U5200,3,Kutilgandek,Sotuvchi tez javob berdi.,2026-02-05,True
+Raf7eae7647,P100198,U5192,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-05,True
+Rfd2298fbd8,P100237,U5045,5,O'rtacha,Sotuvchi tez javob berdi.,2025-12-05,True
+R55fce555cc,P100247,U5183,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-08,True
+R70fcd515a7,P100018,U5053,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-25,False
+Rd727461d35,P100202,U5055,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-06,True
+R667c964bb8,P100191,U5065,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-05,False
+Re942cc32bc,P100151,U5113,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-29,True
+R28e6e2fa5d,P100238,U5131,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-19,True
+R3346ed97bb,P100221,U5104,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-21,True
+R786fe532de,P100012,U5045,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-07,True
+Ra500852862,P100183,U5021,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-10,True
+Rfa09f4836b,P100040,U5201,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-26,True
+Ra77af7a6ff,P100184,U5009,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-25,True
+R5d72e7d134,P100168,U5064,4,O'rtacha,Sotuvchi tez javob berdi.,2025-11-10,True
+Rf6107971e6,P100070,U5218,3,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-18,False
+R28081a82ae,P100004,U5197,5,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-28,False
+R0067f96953,P100206,U5103,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-09-04,True
+R32294e6619,P100076,U5101,3,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-24,True
+Rf0001f098c,P100239,U5184,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-22,True
+R930ea579a9,P100096,U5109,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-24,True
+R0db0272551,P100015,U5095,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-03,True
+Rf5252fca0e,P100004,U5127,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-26,True
+Rd0937a9a01,P100217,U5175,3,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-16,True
+R7b7fc961ec,P100011,U5145,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-10,False
+Re69c4d5317,P100169,U5145,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-03,True
+R511503e7fa,P100200,U5097,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-17,True
+R86696d0f21,P100096,U5121,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-24,False
+R48ff64b4fc,P100155,U5023,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-20,True
+Ra1d9604160,P100250,U5006,3,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-18,False
+R18220aa4a4,P100197,U5072,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-14,False
+R0398608739,P100035,U5116,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-11,True
+R05ea7e40b2,P100167,U5105,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-29,True
+R36b62d6948,P100214,U5122,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-09,False
+R03a6dc7efb,P100105,U5033,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-20,False
+Rbdc242a825,P100243,U5040,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-11-19,True
+R2dae107c8f,P100257,U5183,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-10,True
+R22a92793ba,P100073,U5114,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-02,False
+Rd13123ea5c,P100168,U5145,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-28,True
+Reb244b9ba5,P100046,U5073,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-28,False
+Rec45df64e2,P100152,U5100,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-16,True
+Rb6b50e155b,P100221,U5117,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-17,False
+R8eeb95627e,P100048,U5100,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-01,False
+Rb372a15244,P100080,U5070,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-11-14,False
+Ra8cae78b16,P100034,U5178,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-26,False
+R262669cde7,P100210,U5195,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-04,True
+Rd3c60d874c,P100053,U5129,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-25,True
+R70607d531d,P100106,U5129,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-07,True
+Rc2fdb8c299,P100236,U5097,3,O'rtacha,Sotuvchi tez javob berdi.,2025-12-12,False
+R8a63f5e4cc,P100203,U5009,3,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-30,False
+Radc766262e,P100069,U5083,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-28,True
+R6ea559ec9f,P100034,U5021,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-02,False
+Rf8c18e9e13,P100224,U5035,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-12,True
+R3f7121d0fd,P100009,U5155,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-15,True
+R45a1294fbb,P100200,U5043,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-03,False
+Rf1defe380e,P100078,U5112,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-26,False
+Rdfc6e84fc9,P100110,U5113,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-12,True
+R8ef41fd837,P100052,U5099,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-23,True
+Re969607fe1,P100002,U5012,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-03,True
+Rb58e828d4e,P100122,U5051,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-17,True
+R580c21c053,P100007,U5086,5,Yaxshi,Sotuvchi tez javob berdi.,2025-09-17,True
+R75b5768c06,P100049,U5204,3,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-13,True
+Rb748b8afde,P100055,U5208,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-22,True
+Rd86f2b58c8,P100106,U5138,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-01,True
+Rdd1e8459df,P100054,U5091,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-04,True
+R2e235c773f,P100161,U5003,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-27,True
+Ra978429804,P100142,U5166,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-12,True
+Raa3a7751a3,P100111,U5105,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-06,False
+Rc256ad43c7,P100052,U5182,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-14,True
+R8222e07f1c,P100048,U5153,4,O'rtacha,Sotuvchi tez javob berdi.,2025-12-09,False
+R0a56789a7b,P100068,U5085,5,Yaxshi,Sotuvchi tez javob berdi.,2025-11-21,False
+Rf56efa52a2,P100246,U5017,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-03,False
+R12e8330567,P100229,U5097,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-30,True
+Rad929210a2,P100006,U5059,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-10-02,True
+R9897473576,P100219,U5193,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-21,True
+R564136dd14,P100191,U5127,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-09,True
+R9cbf27b35d,P100019,U5060,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-12-23,False
+R400483842a,P100168,U5034,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-11,True
+R09af50e860,P100212,U5165,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-29,False
+R07b2eded89,P100169,U5087,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-17,True
+R9d1493cb06,P100127,U5205,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-27,True
+R844562e55a,P100195,U5133,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-23,True
+R475ad26c57,P100033,U5125,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-14,True
+R8d118df233,P100072,U5052,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-15,True
+R49c5ac5ff2,P100104,U5060,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-19,False
+Re1c3a42598,P100159,U5042,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-02,True
+R37464478c6,P100127,U5077,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-12-24,False
+Rfe7df8646f,P100103,U5069,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-02,True
+Rb50984107c,P100085,U5120,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-08,True
+R7f1aa97d07,P100221,U5194,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-06,False
+Re92a078e56,P100218,U5218,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-31,True
+Rbc88b482a3,P100089,U5065,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-18,True
+R361991af90,P100192,U5143,2,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-19,True
+R925ffb6188,P100240,U5050,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-02,True
+Rff622e45da,P100256,U5186,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-04,True
+Rc332cfe3de,P100212,U5101,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-08,True
+R4190e20dc0,P100036,U5104,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-08,False
+R787090e3eb,P100083,U5049,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-29,True
+R631116202f,P100250,U5162,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-15,False
+Rc9e6c90f58,P100217,U5188,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-01,True
+R7e2bd2a42f,P100185,U5161,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-08,False
+R8e1427afb7,P100075,U5066,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-08,True
+Rf7303aaa03,P100082,U5003,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-08,True
+Re079a4ace7,P100041,U5132,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-13,False
+R87be059830,P100129,U5177,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-15,False
+R8e187f1417,P100195,U5150,3,O'rtacha,Sotuvchi tez javob berdi.,2025-12-15,False
+Rb35bfdc50d,P100045,U5027,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-11-28,False
+Rb2037da98d,P100137,U5191,4,Yaxshi,Sotuvchi tez javob berdi.,2025-12-11,False
+Rd5f463dd59,P100003,U5043,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-25,True
+R29425757d8,P100213,U5134,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-11-13,False
+Rd3c988f1dc,P100087,U5045,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-05,True
+R7689ccbcbd,P100093,U5128,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-24,False
+R82517a34ca,P100095,U5051,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-10-17,False
+R0da142c08f,P100098,U5066,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-08,False
+R6d06713ace,P100055,U5162,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-15,True
+Rc6a493e9d5,P100063,U5070,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-08,True
+Re11b2c003d,P100244,U5124,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-03,True
+R14603678c7,P100003,U5170,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-25,True
+R69153201fc,P100003,U5096,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-11-08,False
+Rd3643ea24d,P100242,U5193,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-12-19,True
+Rf4c2690b43,P100175,U5080,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-12,True
+Ra259e2dd97,P100029,U5091,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-01,True
+R497b7dfebb,P100205,U5185,5,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-02,True
+Rfc0be3e037,P100143,U5179,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-25,True
+Rcb5a02c71d,P100243,U5131,3,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-19,True
+R70b26e329c,P100164,U5004,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-12,False
+R029c9636c5,P100166,U5173,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-03,True
+Re496569696,P100041,U5089,4,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-26,False
+Rc2376dcf92,P100150,U5155,4,Yaxshi,Sotuvchi tez javob berdi.,2025-10-07,False
+R5118ac1280,P100258,U5008,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-23,True
+Rc4bccc207e,P100239,U5043,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-02,False
+Rd99c9021bc,P100123,U5062,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-23,True
+R84bf23c895,P100014,U5041,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-11,True
+Rac750d7b2b,P100131,U5170,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-10-02,False
+Ra954517ba1,P100251,U5023,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-28,False
+R7f0cab78b5,P100033,U5164,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-07,False
+Re84bbbfa19,P100223,U5206,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-06,True
+R2e0a2e4ce4,P100044,U5028,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-30,False
+Rdb1effb3aa,P100059,U5146,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-20,False
+Rf903bb6cd2,P100000,U5079,4,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2026-01-16,True
+Rbd15f022df,P100198,U5108,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-03,True
+R9e7201ab05,P100113,U5027,2,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-16,False
+R9518d3050b,P100161,U5037,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-06,False
+R5bce3699b6,P100075,U5153,5,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-09,True
+Rf455a2f431,P100158,U5128,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-10,False
+R367a808e14,P100244,U5161,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-14,False
+R436df1bf50,P100192,U5015,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-24,False
+R397df8e0ec,P100115,U5179,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-16,False
+R3ce69d2642,P100200,U5076,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-06,True
+R8e482b554b,P100172,U5108,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-29,False
+Rf0ac24a8fe,P100200,U5018,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-12,True
+Rb3d0d6564b,P100099,U5179,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-25,True
+Rb0121e696f,P100027,U5217,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-27,False
+R10d22a5e0a,P100070,U5113,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-14,False
+R5ed08bcea1,P100107,U5055,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-03,True
+Rc42a41542a,P100052,U5173,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-19,False
+Rbdf8d35f43,P100086,U5014,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-31,True
+R001d5c2b63,P100026,U5030,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-26,True
+Rfcb95a63c9,P100076,U5160,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-02,True
+R38100486d6,P100123,U5101,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-31,False
+R05923bf37d,P100192,U5198,3,Kamchilik bor,Sotuvchi tez javob berdi.,2025-09-23,False
+Ra00e1edafe,P100195,U5070,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-23,True
+R2a14a3ab10,P100061,U5029,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-04,True
+R82572f2066,P100115,U5005,5,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2026-01-25,True
+Rec56bb6782,P100048,U5203,3,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-08,True
+Rbd11cd2c39,P100222,U5076,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-26,True
+Re974b7f0eb,P100094,U5103,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-10,True
+Rd3a1f24888,P100250,U5016,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2026-01-16,False
+Ra064934e0b,P100063,U5192,2,Yaxshi,Sotuvchi tez javob berdi.,2025-10-01,True
+Rd4ecb363d8,P100092,U5001,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-20,True
+Ra2977472a9,P100065,U5147,4,Yaxshi,Sotuvchi tez javob berdi.,2025-10-12,True
+Raffbacac1d,P100131,U5217,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-02,True
+Rd4805cd3b3,P100186,U5139,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-01,True
+R66c7896880,P100023,U5132,5,O'rtacha,Sotuvchi tez javob berdi.,2026-01-15,True
+R96d9bca2f2,P100251,U5177,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-11-30,True
+R3a0f3061dd,P100107,U5176,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-12,True
+R8353b27d7e,P100096,U5036,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-05,True
+R684e660825,P100110,U5151,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-03,False
+Rbf26d109a1,P100216,U5019,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-06,True
+Rd0fc8af2ac,P100083,U5102,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-05,False
+Rbd6fa3910f,P100073,U5137,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-08,False
+R656aa2dfc5,P100098,U5182,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-09,True
+R4d3e077318,P100214,U5210,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-21,True
+Rf4e1f0d4f8,P100126,U5019,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-15,True
+R0d7baf05af,P100208,U5016,4,O'rtacha,Sotuvchi tez javob berdi.,2025-09-23,True
+R8788c958a4,P100170,U5199,4,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-28,True
+R9153d21b65,P100050,U5096,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-27,False
+R0264a7b657,P100063,U5044,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-11-18,True
+Rfc322faf37,P100250,U5024,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-25,False
+R80ef4e773c,P100138,U5155,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-14,True
+R6add18320f,P100199,U5046,4,O'rtacha,Sotuvchi tez javob berdi.,2026-01-15,True
+Ra86470dbc2,P100206,U5122,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-06,True
+R1904a4e06b,P100079,U5168,3,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-06,True
+R6e5e787bb1,P100136,U5013,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-04,False
+R1947a95ef6,P100127,U5173,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-27,True
+R9e06f5e46b,P100181,U5204,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-13,True
+R979a539a29,P100219,U5133,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-18,True
+Rfd32c68f0a,P100044,U5078,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-24,True
+Rbe025f9635,P100039,U5186,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-13,True
+Rbbcd20331c,P100043,U5190,5,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2026-01-05,False
+R4d6e3d6f9b,P100005,U5108,3,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-05,True
+R2c326462c1,P100063,U5103,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-10-19,False
+Rebaefd1cc3,P100003,U5182,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-15,False
+Rc1024eb2a5,P100125,U5189,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-03,True
+R98c055ac09,P100229,U5043,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-28,True
+Rf9ff59c26b,P100187,U5214,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-11-30,False
+R47daed6c7a,P100216,U5126,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-05,False
+Rdc8a425a32,P100173,U5173,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-01,True
+R0a5c25b7a7,P100247,U5075,2,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-01,False
+Re2ee5a3c87,P100201,U5055,4,O'rtacha,Sotuvchi tez javob berdi.,2026-01-10,False
+R82827270d3,P100018,U5118,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-15,True
+R79eba3452e,P100235,U5084,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-28,True
+R55632afd4b,P100095,U5102,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-26,True
+R79501cbf0d,P100101,U5021,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-10,True
+Ra66abf66cb,P100249,U5001,5,Yaxshi,Sotuvchi tez javob berdi.,2025-11-04,True
+R0005357f5b,P100202,U5095,3,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-19,False
+R97993eb2ec,P100137,U5027,3,Kutilgandek,Sotuvchi tez javob berdi.,2025-12-22,True
+R0d46c13a73,P100181,U5191,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-01,False
+R3ba0227240,P100101,U5028,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-11,True
+Rafb307fa30,P100215,U5190,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-12,False
+R1562e29cd5,P100245,U5170,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-17,True
+Re7c2d6662f,P100253,U5204,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-10-03,True
+R2b6385f87c,P100204,U5128,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-09,True
+R4f5cf62ca5,P100055,U5202,5,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-10,True
+R3a010f6a7e,P100006,U5196,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-14,False
+R6adb8f1fd4,P100175,U5109,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-09-03,True
+R082a579acc,P100148,U5072,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-19,True
+R5ca6b023a8,P100078,U5186,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-03,True
+R0a3a58092a,P100058,U5067,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-19,True
+R65ce32ecc4,P100052,U5179,5,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-02-04,True
+R42ada55888,P100076,U5058,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-12,True
+Ree72304e00,P100098,U5037,5,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-02-05,True
+Rd742a3ece4,P100026,U5097,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-18,False
+R5d5a12d403,P100118,U5056,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-01,True
+Rdd2b7fe572,P100218,U5164,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-29,True
+R25fd4fb04d,P100143,U5089,3,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-03,True
+Rd3bb4193d0,P100024,U5046,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-14,False
+R3325e16eec,P100164,U5054,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-11,False
+R1b15d7a650,P100051,U5110,3,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-04,True
+Rb37950dd30,P100155,U5028,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-04,False
+R9d9f7601e2,P100066,U5084,5,O'rtacha,Sotuvchi tez javob berdi.,2025-12-02,False
+Rff138a46b5,P100190,U5060,3,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-24,True
+R0bbeb60f0d,P100044,U5027,4,Yaxshi,Sotuvchi tez javob berdi.,2026-02-02,True
+Rfc03328f38,P100097,U5049,5,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-26,True
+Rf2a5c24dfc,P100175,U5077,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-22,True
+Re4a6bb4738,P100078,U5011,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-17,True
+R97726032c8,P100129,U5194,3,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-03,True
+R08b260e376,P100060,U5111,4,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-17,True
+Re2b4606e70,P100257,U5202,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-02-01,True
+R339dd49f9c,P100066,U5074,3,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-09-16,False
+R44b4df24ce,P100097,U5189,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-15,False
+R67c60c234a,P100038,U5042,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-12-08,True
+R21d3aba5b6,P100199,U5102,4,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-23,True
+Rf1d2647616,P100081,U5146,4,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-03,False
+Rcda975bcd5,P100233,U5128,5,Kamchilik bor,Sotuvchi tez javob berdi.,2026-01-13,True
+Rfc126430a4,P100112,U5075,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-20,True
+Rafbacc6ae2,P100114,U5011,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-14,True
+Rb65fbe770c,P100075,U5071,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-14,True
+Rd75a263f10,P100127,U5210,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-09-30,True
+R17c1500a49,P100177,U5161,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-23,True
+R166e3c3e0c,P100135,U5184,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-02-04,True
+R9c8624cb86,P100029,U5160,3,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-27,False
+Ra2d331a95d,P100143,U5045,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-16,False
+R7525957077,P100054,U5184,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-07,False
+R67281579e4,P100131,U5160,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2026-01-20,True
+R93e7a929b7,P100226,U5056,4,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-23,True
+Rdefbdd177f,P100202,U5039,3,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-21,True
+R1025fc5a9a,P100245,U5023,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-27,True
+R45126dadb4,P100090,U5048,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-17,True
+R39e980a52e,P100010,U5079,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-10,False
+Rfa271ffc7c,P100096,U5017,3,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-19,True
+R0cd3e0cd93,P100206,U5025,4,Kamchilik bor,"Kutganimdek emas, lekin yomon ham emas.",2025-10-06,False
+R3d3700ef7f,P100006,U5154,3,Zo'r mahsulot,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-08,True
+R5ef6879b73,P100006,U5195,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-04,True
+R61e429f4fa,P100042,U5068,4,Yaxshi,Sotuvchi tez javob berdi.,2026-02-01,True
+R6dd8e878f5,P100004,U5202,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-11-26,False
+R53e4ed0e5d,P100043,U5051,4,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-23,False
+Rdf65b9add2,P100083,U5078,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-10,True
+R84333f726b,P100136,U5160,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-06,False
+Rdc7ee13050,P100052,U5139,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-09,False
+R6c41c8dc1b,P100212,U5036,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-07,True
+R7fa4e13d84,P100197,U5037,5,O'rtacha,Sotuvchi tez javob berdi.,2025-11-13,True
+R1b9cebe7c2,P100196,U5175,5,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2026-01-04,True
+R809f7f698f,P100056,U5057,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-01,True
+Rf747c022b5,P100170,U5030,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-12,True
+R01ba23a60f,P100091,U5109,5,Tavsiya qilaman,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-02-01,True
+R3a23af1aba,P100217,U5038,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-17,True
+Rc2a597922d,P100146,U5089,4,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-06,False
+R98efe55452,P100135,U5207,4,Kamchilik bor,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-01,False
+Re61d79b301,P100076,U5199,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-21,True
+R77138d602c,P100228,U5184,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-29,True
+Rfcc9596a05,P100142,U5037,5,Zo'r mahsulot,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-03,True
+R9723737bca,P100197,U5090,4,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-18,True
+R834e59cc22,P100211,U5154,4,Kamchilik bor,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-06,False
+R123cfc2c19,P100125,U5098,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2026-01-06,True
+R1d06650f2c,P100252,U5136,3,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-08,True
+R3dde2fbd57,P100215,U5134,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-10-27,False
+Re080a5019a,P100120,U5092,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-05,True
+Re0336c644f,P100242,U5034,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-29,True
+Rf808509bfb,P100071,U5075,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2026-01-20,False
+R700345082d,P100215,U5062,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-15,False
+Rfb7af7aada,P100060,U5178,5,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-06,False
+R22070eee5b,P100217,U5095,5,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-09-28,False
+Rd608be75a0,P100037,U5122,4,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-08,True
+Red8889a09f,P100072,U5020,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-04,True
+Rc02a1f72fc,P100213,U5038,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-06,False
+Rc06e6eef39,P100153,U5120,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-11-26,True
+R329a6d736c,P100006,U5073,3,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-16,False
+R8862c51a9a,P100016,U5154,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-10-12,True
+R3fb5293a50,P100216,U5174,3,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-11-06,False
+Re44687e40b,P100256,U5078,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-18,False
+R3b3f48d6bd,P100139,U5023,5,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-03,False
+R65e1a94a02,P100205,U5158,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-10,True
+Re21997eb13,P100039,U5209,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-01,True
+R5a0a19c3ff,P100207,U5211,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-14,False
+R7cd449be82,P100217,U5049,3,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-27,True
+R73cd23dd80,P100171,U5007,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-12,True
+R7c10d2706f,P100033,U5054,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-19,True
+Rcd085107f8,P100103,U5163,4,Zo'r mahsulot,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-08,True
+Ra87a532215,P100022,U5144,4,Kutilgandek,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-13,True
+Rc7fb63ea85,P100158,U5002,5,O'rtacha,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-11,True
+Rf057ef87c4,P100161,U5192,5,Kutilgandek,Sotuvchi tez javob berdi.,2025-12-01,False
+Rb4faeb71d3,P100049,U5084,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-07,True
+R4281a8c946,P100076,U5006,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-01,True
+R3637be2c4a,P100019,U5074,5,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-28,True
+R7e6bd4a823,P100047,U5183,4,Yaxshi,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-07,False
+Re9456a1e1b,P100082,U5128,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-02-03,False
+R15bc8db02a,P100174,U5114,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-14,True
+R14746a126d,P100220,U5010,4,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-09,True
+Rccf5f3f0b7,P100038,U5039,4,Tavsiya qilaman,Sotuvchi tez javob berdi.,2026-01-06,True
+R7590b6d361,P100007,U5036,4,O'rtacha,"Kutganimdek emas, lekin yomon ham emas.",2025-09-23,True
+R0f42ce3236,P100232,U5080,4,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-10-12,True
+Rdce5fe6f4e,P100186,U5090,3,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-16,False
+Rb89dba5327,P100235,U5066,5,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-23,False
+R726af7f30b,P100071,U5031,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-11,True
+R0b1a80e8ab,P100146,U5102,5,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2025-10-04,True
+R89b6a87f31,P100160,U5095,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2025-12-15,True
+R6dcdb3c150,P100134,U5174,5,Zo'r mahsulot,"Kutganimdek emas, lekin yomon ham emas.",2025-09-15,False
+R2d52d565c0,P100125,U5179,5,Tavsiya qilaman,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-10,False
+R7f6dd1f0ba,P100148,U5096,5,Yaxshi,"Kutganimdek emas, lekin yomon ham emas.",2025-12-12,False
+R1d042c2b9f,P100114,U5099,4,Kutilgandek,Sotuvchi tez javob berdi.,2025-09-24,True
+R6ea2204189,P100239,U5164,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-28,True
+Ra65f074670,P100055,U5101,5,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-12-12,True
+Rf296933671,P100162,U5087,4,Tavsiya qilaman,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-25,False
+Reb49cdbfcb,P100243,U5029,3,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-09-10,True
+R9a5a756ba7,P100240,U5037,4,Kamchilik bor,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-11-21,True
+Re06fae4204,P100194,U5015,5,O'rtacha,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-12-31,True
+R567dfbaa35,P100108,U5005,4,Kamchilik bor,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-11-09,True
+R16cf97f47f,P100090,U5021,4,Yaxshi,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-10,True
+Rc338ff5094,P100152,U5182,5,Kutilgandek,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-13,True
+R7702b0af2c,P100132,U5047,5,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-12-19,True
+R09dda36d23,P100152,U5042,5,Yaxshi,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-12-17,True
+R8c550cd7b6,P100082,U5178,3,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2026-01-25,True
+R44f8c0c153,P100005,U5143,5,Tavsiya qilaman,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-09-20,False
+R4085eb4252,P100074,U5082,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-11-21,True
+R555259f7ea,P100234,U5037,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-09-30,False
+R4cf1e0502f,P100208,U5067,5,Tavsiya qilaman,Sotuvchi tez javob berdi.,2025-09-01,False
+R9058b0703c,P100064,U5162,5,Kutilgandek,Sotuvchi tez javob berdi.,2026-01-27,True
+Rc91a694124,P100111,U5190,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2026-01-18,False
+R7a0e489734,P100193,U5055,3,O'rtacha,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-19,False
+R85beaff0b6,P100007,U5094,5,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-11-17,False
+R334c8d1ab7,P100257,U5209,4,Zo'r mahsulot,Sotuvchi tez javob berdi.,2026-01-06,True
+R12cf4e4e65,P100233,U5105,4,Kutilgandek,"Qadoqlash yaxshi, yo'riqnoma tushunarli.",2025-11-30,False
+R40ae14e2c1,P100218,U5133,4,O'rtacha,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-10-16,True
+R5fbbeec259,P100191,U5045,4,Tavsiya qilaman,"Kutganimdek emas, lekin yomon ham emas.",2025-10-12,True
+Radf5732496,P100195,U5072,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-21,True
+Rc6223ed150,P100050,U5022,4,Zo'r mahsulot,"Yetkazib berish tez bo'ldi, sifatidan mamnunman.",2025-09-05,True
+R551c2c0b8e,P100210,U5026,3,Kutilgandek,Sotuvchi tez javob berdi.,2026-02-07,False
+R5478d2b1bc,P100051,U5162,4,Kutilgandek,"Kutganimdek emas, lekin yomon ham emas.",2026-01-27,False
+R98af144ea8,P100148,U5218,4,Kutilgandek,"Narxi biroz qimmat, lekin brendi yaxshi.",2025-10-28,False
+R50a927b293,P100195,U5029,5,Yaxshi,"Samarasi yaxshi bo'ldi, qayta olaman.",2025-10-02,True
+R825c17560d,P100237,U5105,5,Kamchilik bor,Sotuvchi tez javob berdi.,2025-12-11,True
