@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv
+.venv-*/
+venv/
+pip-log.txt
+*.sqlite3
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Virtualenv
+.env/
+venv/
+ENV/
+
+# Logs and temp
+logs/
+temp/
+*.log
+
+# PyTorch / Keras / model files (LFS ishlatayotganingiz uchun bularni o'chirdim)
+models/
+
+# Node / React Native
+node_modules/
+npm-debug.log
+yarn-error.log
